@@ -1,0 +1,27 @@
+# R environment for 02_dada2_R and 04_analysis (Linux, Windows WSL, macOS)
+#   conda env create -f envs/r_16s.yml && conda activate r_16s
+# R 4.3 / Bioconductor 3.18 is used because microbiomeMarker (LEfSe) was later removed from Bioconductor.
+name: r_16s
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.3
+  - r-tidyverse
+  - r-vegan
+  - r-ggpubr
+  - r-rstatix
+  - r-pheatmap
+  - r-openxlsx
+  - r-readxl
+  - r-ggrepel
+  - r-ape
+  - r-phangorn
+  - bioconductor-dada2
+  - bioconductor-decipher
+  - bioconductor-phyloseq
+  - bioconductor-biomformat
+  - bioconductor-decontam
+  - bioconductor-microbiomemarker=1.8
+  - bioconductor-ancombc=2.4
+  - bioconductor-maaslin2=1.16
