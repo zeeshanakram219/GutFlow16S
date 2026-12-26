@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this pipeline, please cite it, and also cite the tools it runs (docs/METHODS_TEXT.md)."
+title: "microbiome-16S-pipeline: from FASTQ files to microbiome statistics and figures"
+type: software
+authors:
+  - family-names: Akram
+    given-names: Muhammad Zeeshan
+    affiliation: "KU Leuven"
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/zeeshanakram219/microbiome-16S-pipeline"

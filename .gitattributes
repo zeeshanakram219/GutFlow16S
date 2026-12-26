@@ -1,0 +1,7 @@
+# Scripts keep Linux line endings, also when the repository is downloaded with git on Windows
+*.sh  text eol=lf
+*.R   text eol=lf
+*.py  text eol=lf
+*.tsv text eol=lf
+*.gz  binary
+*.png binary

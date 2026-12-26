@@ -1,0 +1,13 @@
+# your data, databases and results stay on your computer
+data/*
+!data/README.md
+databases/*
+!databases/README.md
+results/
+*.qza
+*.qzv
+# R
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
