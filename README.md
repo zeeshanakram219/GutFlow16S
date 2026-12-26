@@ -139,4 +139,4 @@ The code has the [MIT licence](LICENSE). The example sequences come from Greenge
 **Muhammad Zeeshan Akram**, postdoctoral researcher, animal gut health and microbiota, KU Leuven, Belgium.
 Questions or problems: please open an [issue](https://github.com/zeeshanakram219/microbiome-16S-pipeline/issues).
 
-The PacBio script is based on the DADA2 tutorial written by Luke Comer (2022) and on the DADA2 long-read workflow of Callahan et al. (2019).
+The PacBio script is based on the DADA2 tutorial written by Luke Comer (KU Leuven, PhD) and on the DADA2 long-read workflow of Callahan et al. (2019).
