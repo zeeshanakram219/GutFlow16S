@@ -1,0 +1,28 @@
+sample-id	sample_type	treatment	run	dose	pH	Total_VFA	Acetate	Propionate	Butyrate	Ammonia
+S01	sample	Control	A	0	6.52	87.3	60.0	24.0	11.4	20.1
+S02	sample	Control	A	0	6.42	87.3	56.8	25.0	13.9	17.8
+S03	sample	Control	B	0	6.43	83.9	60.3	22.4	13.4	17.6
+S04	sample	Control	B	0	6.39	84.5	58.3	23.7	13.0	16.4
+S05	sample	Control	C	0	6.47	90.0	59.8	22.7	12.1	17.2
+S06	sample	Control	C	0	6.48	90.9	58.8	23.5	12.1	16.6
+S07	sample	Low	A	5	6.29	91.1	57.0	21.8	16.7	17.0
+S08	sample	Low	A	5	5.86	112.5	48.5	20.1	25.3	16.2
+S09	sample	Low	B	5	6.4	88.0	58.3	23.3	14.3	15.6
+S10	sample	Low	B	5	6.27	87.8	56.0	23.4	15.1	17.7
+S11	sample	Low	C	5	6.5	84.6	63.4	21.5	10.8	16.8
+S12	sample	Low	C	5	6.41	96.7	57.8	22.7	14.0	11.3
+S13	sample	Medium	A	10	6.31	97.7	60.2	20.5	15.3	18.5
+S14	sample	Medium	A	10	6.28	97.4	54.1	23.6	17.3	16.7
+S15	sample	Medium	B	10	6.04	103.0	44.9	22.7	27.2	16.0
+S16	sample	Medium	B	10	6.2	99.7	52.3	22.2	20.1	17.0
+S17	sample	Medium	C	10	6.29	96.4	53.4	23.5	18.4	13.9
+S18	sample	Medium	C	10	6.16	96.6	54.8	20.9	19.6	17.3
+S19	sample	High	A	15	5.94	113.2	43.9	21.0	30.3	16.8
+S20	sample	High	A	15	6.21	97.9	54.4	20.7	20.0	18.5
+S21	sample	High	B	15	5.81	116.7	43.2	20.4	31.6	17.0
+S22	sample	High	B	15	5.97	109.6	41.6	25.1	28.4	13.8
+S23	sample	High	C	15	6.07	107.4	44.0	24.3	25.0	16.1
+S24	sample	High	C	15	5.94	98.1	46.1	21.9	26.3	17.4
+NEG1	negative		A							
+NEG2	negative		B							
+NEG3	negative		C							
