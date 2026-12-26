@@ -1,6 +1,8 @@
-# 16S microbiome pipeline: from FASTQ to figures
+# GutFlow16S
 
-A complete and reusable workflow for 16S rRNA gene (amplicon) data. It starts with raw FASTQ files and ends with statistics, publication figures and Excel tables. It was developed for livestock gut microbiota (pigs, poultry, *in vitro* fermentation), but it works for any 16S study.
+**From FASTQ to figures: a complete 16S microbiome workflow**
+
+GutFlow16S is a complete and reusable workflow for 16S rRNA gene (amplicon) data. It starts with raw FASTQ files and ends with statistics, publication figures and Excel tables. It was developed for livestock gut microbiota (pigs, poultry, *in vitro* fermentation), but it works for any 16S study.
 
 - **Two routes from FASTQ to ASVs:** QIIME 2 (Linux / WSL) or DADA2 in R (also Windows), for Illumina and PacBio full-length reads
 - **One R analysis** for both routes, controlled by one settings file: you do not edit the code
@@ -70,8 +72,8 @@ The two contaminants that were added to the reads (*Ralstonia* and *Bradyrhizobi
 Linux, macOS, or Windows with [WSL](https://learn.microsoft.com/windows/wsl/install), with [conda](https://docs.conda.io) installed.
 
 ```bash
-git clone https://github.com/zeeshanakram219/microbiome-16S-pipeline.git
-cd microbiome-16S-pipeline
+git clone https://github.com/zeeshanakram219/GutFlow16S.git
+cd GutFlow16S
 
 # 1. FASTQ -> ASVs, taxonomy, tree (about 10 minutes)
 conda env create -n qiime2-amplicon-2024.10 --file https://data.qiime2.org/distro/amplicon/qiime2-amplicon-2024.10-py310-linux-conda.yml
@@ -92,7 +94,7 @@ Rscript example/check_against_truth.R
 
 The results are in `results/example/analysis`. No PICRUSt2? Put `pathways = NULL` in `config/analysis_example.R`.
 
-**Only R, for example RStudio on Windows?** Run `envs/install_R_packages.R`, open `microbiome-16S-pipeline.Rproj`, and then:
+**Only R, for example RStudio on Windows?** Run `envs/install_R_packages.R`, open `GutFlow16S.Rproj`, and then:
 
 ```r
 config_file <- "config/dada2_example.R"
@@ -137,6 +139,6 @@ The code has the [MIT licence](LICENSE). The example sequences come from Greenge
 ## Author and acknowledgements
 
 **Muhammad Zeeshan Akram**, postdoctoral researcher, animal gut health and microbiota, KU Leuven, Belgium.
-Questions or problems: please open an [issue](https://github.com/zeeshanakram219/microbiome-16S-pipeline/issues).
+Questions or problems: please open an [issue](https://github.com/zeeshanakram219/GutFlow16S/issues).
 
 The PacBio script is based on the DADA2 tutorial written by Luke Comer (KU Leuven, PhD) and on the DADA2 long-read workflow of Callahan et al. (2019).
